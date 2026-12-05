@@ -1,6 +1,6 @@
 # 🐍 Python Learning Journey
 
-A structured collection of Python programs I wrote while learning Python from scratch, moving from basics to mini projects. Each topic has concept examples and practice problems.
+A structured collection of Python programs I wrote while learning Python from scratch, moving from basics to mini projects. Each chapter has concept examples and practice problems.
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-yellow)
@@ -20,7 +20,7 @@ Following the playlist [Python Language Full Course (2026)](https://www.youtube.
 
 ```
 Python_Learning/
-├── Basics/
+├── Chapter_1_Basics/
 │   ├── 1.1stprogram.py
 │   ├── 2.Variable.py
 │   ├── 3.Sum.py
@@ -28,30 +28,53 @@ Python_Learning/
 │   ├── 5.Operator.py
 │   ├── 6.Type_Conversion.py
 │   ├── 7.User_Input.py
-│   └── 8–11. Practice problems (Sum, Square Area, Average, Greater Than)
+│   ├── 8–11. Practice: Sum, Square Area, Average, Greater Than
+│   └── 12.Expression_Execution.py
 │
-└── Strings and Conditional Statements/
-    ├── 1. String.py
-    ├── 2.String_Functions.py
-    ├── 3–4. Practice: First Name, Occurrences
-    ├── 5.Conditional_Statements.py
-    ├── 6.P3_Grade.py
-    ├── 7.Nesting.py
-    └── 8–11. Practice: Odd/Even, Greatest of 3, Largest of 4, Multiples
+├── Chapter_2_Strings and Conditional Statements/
+│   ├── 1.String.py
+│   ├── 2.String_Functions.py
+│   ├── 3–4. Practice: First Name, Occurrences
+│   ├── 5.Conditional_Statements.py
+│   ├── 6.P3_Grade.py
+│   ├── 7.Nesting.py
+│   └── 8–11. Practice: Odd/Even, Greatest of 3, Largest of 4, Multiples
+│
+└── Chapter_3_Lists and Tuples/
+    ├── 1.Lists.py
+    ├── 2.List_Slicing.py
+    ├── 3.List_Methods.py
+    ├── 4.Tuples.py
+    ├── 5.Tuples_Slicing.py
+    ├── 6.Tuple_Methods.py
+    ├── 7.P1_Movie_List.py
+    ├── 8.P2_Palindrome_or_Not.py
+    ├── 9.P3_Count_students.py
+    └── 10.P4_Sort_A_to_D.py
 ```
 
 ## ✅ Topics Covered
 
-- [x] Python basics: variables, comments, operators
+- [x] Python basics: variables, comments, operators, expression execution
 - [x] Type conversion and user input
 - [x] Strings and string functions
 - [x] Conditional statements (`if`, `elif`, `else`) and nesting
+- [x] Lists: indexing, slicing and list methods
+- [x] Tuples: slicing and tuple methods
+- [ ] Dictionaries and sets
 - [ ] Loops
-- [ ] Lists, tuples, sets, dictionaries
 - [ ] Functions
 - [ ] File handling
 - [ ] OOP
 - [ ] Mini projects
+
+## 🧩 Practice Problems Solved
+
+| Chapter | Problems |
+|---------|----------|
+| Basics | Sum, area of a square, average, greater of two numbers |
+| Strings and Conditionals | First name, character occurrences, grade calculator, odd/even, greatest of 3 and 4 numbers, multiples |
+| Lists and Tuples | Movie list, palindrome check, counting students, sorting A to D |
 
 ## ▶️ How to Run
 
@@ -63,12 +86,8 @@ Python_Learning/
    ```
 3. Run any program
    ```bash
-   python "Strings and Conditional Statements/10.P6_Largest_of_4.py"
+   python "Chapter_3_Lists and Tuples/8.P2_Palindrome_or_Not.py"
    ```
-
-## 💡 Sample Program
-
-**Largest of 4 numbers** (`10.P6_Largest_of_4.py`): takes four numbers from the user and uses `if / elif / else` with logical operators to print the greatest.
 
 ## 🚀 Roadmap
 
