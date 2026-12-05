@@ -21,7 +21,7 @@ print(len(marks))
 
 '''
 In other language,arrays store data of  same data type.
-While in Python ,List has no such rule.....can we have different datatypes.
+While in Python ,List has no such rule.....we can have different datatypes.
 
 e.g. 
 student = ["Karan",75,"Delhi"]
