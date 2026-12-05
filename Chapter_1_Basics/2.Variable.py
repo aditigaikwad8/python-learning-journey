@@ -32,3 +32,9 @@ old = False
 a = None
 print(type(old))
 print(type(a))  
+
+'''
+There are 2 types of languages
+1)Implicit ---->No need to mention the data type ....e.g.Python
+2)Explicit ---->Need to mention the data type .....e.g.Java,C++
+'''
