@@ -40,17 +40,27 @@ Python_Learning/
 │   ├── 7.Nesting.py
 │   └── 8–11. Practice: Odd/Even, Greatest of 3, Largest of 4, Multiples
 │
-└── Chapter_3_Lists and Tuples/
-    ├── 1.Lists.py
-    ├── 2.List_Slicing.py
-    ├── 3.List_Methods.py
-    ├── 4.Tuples.py
-    ├── 5.Tuples_Slicing.py
-    ├── 6.Tuple_Methods.py
-    ├── 7.P1_Movie_List.py
-    ├── 8.P2_Palindrome_or_Not.py
-    ├── 9.P3_Count_students.py
-    └── 10.P4_Sort_A_to_D.py
+├── Chapter_3_Lists and Tuples/
+│   ├── 1.Lists.py
+│   ├── 2.List_Slicing.py
+│   ├── 3.List_Methods.py
+│   ├── 4.Tuples.py
+│   ├── 5.Tuples_Slicing.py
+│   ├── 6.Tuple_Methods.py
+│   ├── 7.P1_Movie_List.py
+│   ├── 8.P2_Palindrome_or_Not.py
+│   ├── 9.P3_Count_students.py
+│   └── 10.P4_Sort_A_to_D.py
+│
+└── Chapter_4_Dictionary_and_Sets/
+    ├── 1.Dictionary.py
+    ├── 2.Dictionary_Methods.py
+    ├── 3.Sets.py
+    ├── 4.Set_Methods.py
+    ├── 5.P1_Word_Meanings.py
+    ├── 6.P2_Count_Unique_Subj.py
+    ├── 7.P3_Marks_Dictionary.py
+    └── 8.P4_Set.py
 ```
 
 ## ✅ Topics Covered
@@ -61,7 +71,8 @@ Python_Learning/
 - [x] Conditional statements (`if`, `elif`, `else`) and nesting
 - [x] Lists: indexing, slicing and list methods
 - [x] Tuples: slicing and tuple methods
-- [ ] Dictionaries and sets
+- [x] Dictionaries and dictionary methods
+- [x] Sets and set methods
 - [ ] Loops
 - [ ] Functions
 - [ ] File handling
@@ -75,6 +86,7 @@ Python_Learning/
 | Basics | Sum, area of a square, average, greater of two numbers |
 | Strings and Conditionals | First name, character occurrences, grade calculator, odd/even, greatest of 3 and 4 numbers, multiples |
 | Lists and Tuples | Movie list, palindrome check, counting students, sorting A to D |
+| Dictionary and Sets | Word meanings, counting unique subjects, marks dictionary, set operations |
 
 ## ▶️ How to Run
 
