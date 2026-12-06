@@ -8,7 +8,7 @@ A structured collection of Python programs I wrote while learning Python from sc
 
 ## 📖 About
 
-I'm Aditi Gaikwad, a 4th-year B.Tech CSE (AI & Analytics) student. This repository documents my Python learning, with the aim of building a strong programming foundation before moving into data analysis and machine learning.
+I'm Aditi Gaikwad, a  B.Tech CSE (AI & Analytics) student. This repository documents my Python learning, with the aim of building a strong programming foundation before moving into data analysis and machine learning.
 
 ## 🎓 Learning Source
 
@@ -28,17 +28,24 @@ Python_Learning/
 │   ├── 5.Operator.py
 │   ├── 6.Type_Conversion.py
 │   ├── 7.User_Input.py
-│   ├── 8–11. Practice: Sum, Square Area, Average, Greater Than
+│   ├── 8.P1_Sum.py
+│   ├── 9.P2_Square_Area.py
+│   ├── 10.P3_Average.py
+│   ├── 11.P4_Greater_than.py
 │   └── 12.Expression_Execution.py
 │
 ├── Chapter_2_Strings and Conditional Statements/
-│   ├── 1.String.py
+│   ├── 1. String.py
 │   ├── 2.String_Functions.py
-│   ├── 3–4. Practice: First Name, Occurrences
+│   ├── 3.P1_First_Name.py
+│   ├── 4.P2_Occurrences.py
 │   ├── 5.Conditional_Statements.py
 │   ├── 6.P3_Grade.py
 │   ├── 7.Nesting.py
-│   └── 8–11. Practice: Odd/Even, Greatest of 3, Largest of 4, Multiples
+│   ├── 8.P4_Odd_Even.py
+│   ├── 9.P5_Greatest_3.py
+│   ├── 10.P6_Largest_of_4.py
+│   └── 11.P7_Multiple_of_7.py
 │
 ├── Chapter_3_Lists and Tuples/
 │   ├── 1.Lists.py
