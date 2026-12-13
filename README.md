@@ -85,9 +85,9 @@ Python_Learning/
     ├── 13.Range.py
     ├── 14.P8_1_to_100.py
     ├── 15.P9_100_to_1.py
-    ├── 16.P10_Multiplication_Table.py
+    ├── 16.P10_Multiplication_Table_of_n.py
     ├── 17.Pass_Statement.py
-    ├── 18.P11_Sum_of_n_Numbers.py
+    ├── 18.P11_Sum_of_n.py
     └── 19.P12_Factorial.py
 ```
 
@@ -101,7 +101,7 @@ Python_Learning/
 - [x] Tuples: slicing and tuple methods
 - [x] Dictionaries and dictionary methods
 - [x] Sets and set methods
-- [ ] Loops
+- [x] Loops: `while`, `for`, `range()`, `break`, `continue` and `pass`
 - [ ] Functions
 - [ ] File handling
 - [ ] OOP
@@ -115,6 +115,7 @@ Python_Learning/
 | Strings and Conditionals | First name, character occurrences, grade calculator, odd/even, greatest of 3 and 4 numbers, multiples |
 | Lists and Tuples | Movie list, palindrome check, counting students, sorting A to D |
 | Dictionary and Sets | Word meanings, counting unique subjects, marks dictionary, set operations |
+| Loops | Print 1 to 100 and 100 to 1, multiplication table, traversing lists and tuples, searching an element in a tuple, sum of n numbers, factorial |
 
 ## ▶️ How to Run
 
