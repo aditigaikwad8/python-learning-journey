@@ -13,3 +13,5 @@ for num in tuple:
         print("Num found at index:",idx)
         # break # if we want our number to be print only once then use 'break'
     idx += 1
+
+# This is called Linear Search
