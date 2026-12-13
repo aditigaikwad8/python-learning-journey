@@ -59,15 +59,36 @@ Python_Learning/
 │   ├── 9.P3_Count_students.py
 │   └── 10.P4_Sort_A_to_D.py
 │
-└── Chapter_4_Dictionary_and_Sets/
-    ├── 1.Dictionary.py
-    ├── 2.Dictionary_Methods.py
-    ├── 3.Sets.py
-    ├── 4.Set_Methods.py
-    ├── 5.P1_Word_Meanings.py
-    ├── 6.P2_Count_Unique_Subj.py
-    ├── 7.P3_Marks_Dictionary.py
-    └── 8.P4_Set.py
+├── Chapter_4_Dictionary_and_Sets/
+│   ├── 1.Dictionary.py
+│   ├── 2.Dictionary_Methods.py
+│   ├── 3.Sets.py
+│   ├── 4.Set_Methods.py
+│   ├── 5.P1_Word_Meanings.py
+│   ├── 6.P2_Count_Unique_Subj.py
+│   ├── 7.P3_Marks_Dictionary.py
+│   └── 8.P4_Set.py
+│
+└── Chapter_5_Loops/
+    ├── 1.Loops.py
+    ├── 2.While_Loop.py
+    ├── 3.P1_1_to_100.py
+    ├── 4.P2_100_to_1.py
+    ├── 5.P3_n_Multiplication.py
+    ├── 6.P4_List_in_loop.py
+    ├── 7.P5_Tuple_Loop.py
+    ├── 8.Break.py
+    ├── 9.Continue.py
+    ├── 10.For_Loop.py
+    ├── 11.P6_List_using_Loop.py
+    ├── 12.P7_Search_x_in_Tuple.py
+    ├── 13.Range.py
+    ├── 14.P8_1_to_100.py
+    ├── 15.P9_100_to_1.py
+    ├── 16.P10_Multiplication_Table.py
+    ├── 17.Pass_Statement.py
+    ├── 18.P11_Sum_of_n_Numbers.py
+    └── 19.P12_Factorial.py
 ```
 
 ## ✅ Topics Covered
